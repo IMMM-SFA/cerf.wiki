@@ -1,4 +1,4 @@
-## The following are datasets that are supported by the `teleconnect` package:
+## The following are datasets that are supported by the `cerf` package:
 
 | Sector | Dataset | Reference | Usage | Year |
 | -- | -- | -- | -- | -- |
