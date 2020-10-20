@@ -1,1 +1,9 @@
-Supporting Data Table
+## The following are datasets that are supported by the `cerf` package:
+
+| Dataset | Reference | Usage | Year | Original Format | New Format |
+
+ 
+
+## References
+
+* [1] 
