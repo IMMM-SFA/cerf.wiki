@@ -2,18 +2,18 @@
 
 | Dataset | File Name | Reference | Usage | Year |
 | -- | -- | -- | -- | -- |
-| BLM NLCS Headwater Forest Reserve || [1] | C | 2019 |
-| Nature Conservancy lands || [2] | M | 2010 and 2015 |
+| BLM NLCS Headwater Forest Reserve | NatlMonuments_NatlConservationAreas.tif | [1] | C | 2019 |
+| Nature Conservancy lands | NatlMonuments_NatlConservationAreas.tif | [2] | M | 2010 and 2015 |
 | BLM NLCS National Monuments || [3] | s | 2016 |
-| BLM NLCS Outstanding Natural Areas || [4] | Count number of water dependent power plants within the watershed.  | 2008 |
+| BLM NLCS Outstanding Natural Areas | NatlMonuments_NatlConservationAreas.tif | [4] | Count number of water dependent power plants within the watershed.  | 2008 |
 | BLM NLCS Scenic Rivers | [5] | Count number of flood control dams within the city’s watersheds | 2012 |
-| BLM NLCS Steens Mountain CMPA | [6] | Land classes per city zone | 2016 |
-| BLM NLCS Trails Historic West | [7] | Count number of economic land use classes within the city’s watershed | 2013 |
-| BLM NLCS Trails Scenic East | [8] | Reclassify crop class raster to GCAM classes | 2018 |
-| BLM NLCS Wilderness | [9] | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
-| BLM NLCS Wilderness Study Areas | [10] | Count the number of transfers from one watershed to another. | 2020 |
-| FWS Critical Habitat | [11] | Count the number of climate regions that watershed reaches. | 2017 |
-| FWS Land Interests | [12] | Get population data for each city. | 2010 |
+| BLM NLCS Steens Mountain CMPA | NatlMonuments_NatlConservationAreas.tif | [6] | Land classes per city zone | 2016 |
+| BLM NLCS Trails Historic West | historictrail.tif | [7] | Count number of economic land use classes within the city’s watershed | 2013 |
+| BLM NLCS Trails Scenic East | scenictrail.tif | [8] | Reclassify crop class raster to GCAM classes | 2018 |
+| BLM NLCS Wilderness | wld_poly.tif | [9] | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
+| BLM NLCS Wilderness Study Areas | wsa_poly.tif | [10] | Count the number of transfers from one watershed to another. | 2020 |
+| FWS Critical Habitat | crithab.tif | [11] | Count the number of climate regions that watershed reaches. | 2017 |
+| FWS Land Interests | fws_interest2020.tif | [12] | Get population data for each city. | 2010 |
 | FWS National Wildlife Refuges | [13] | Use HUC4 to connect to reach codes. | NA |
 | FWS Special Designation | [14] | Use watersheds, withdrawals, and city centroid shapefiles to conduct teleconnect analysis. | NA |
 | ARS lands | [15] | Calculate waste flow within watersheds. | 2012 |
