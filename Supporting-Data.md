@@ -2,10 +2,10 @@
 
 | Dataset | File Name | Reference | Usage | Year |
 | -- | -- | -- | -- | -- |
-| BLM NLCS Headwater Forest Reserve | [1] | C | 2019 |
-| Nature Conservancy lands | [2] | M | 2010 and 2015 |
-| BLM NLCS National Monuments | [3] | s | 2016 |
-| BLM NLCS Outstanding Natural Areas | [4] | Count number of water dependent power plants within the watershed.  | 2008 |
+| BLM NLCS Headwater Forest Reserve || [1] | C | 2019 |
+| Nature Conservancy lands || [2] | M | 2010 and 2015 |
+| BLM NLCS National Monuments || [3] | s | 2016 |
+| BLM NLCS Outstanding Natural Areas || [4] | Count number of water dependent power plants within the watershed.  | 2008 |
 | BLM NLCS Scenic Rivers | [5] | Count number of flood control dams within the city’s watersheds | 2012 |
 | BLM NLCS Steens Mountain CMPA | [6] | Land classes per city zone | 2016 |
 | BLM NLCS Trails Historic West | [7] | Count number of economic land use classes within the city’s watershed | 2013 |
@@ -18,22 +18,19 @@
 | FWS Special Designation | [14] | Use watersheds, withdrawals, and city centroid shapefiles to conduct teleconnect analysis. | NA |
 | ARS lands | [15] | Calculate waste flow within watersheds. | 2012 |
 | National Atlas FWS Lands | [16] | Calculate population within watershed. | 2010 |
-| National Atlas NPS Lands | [17] | Calculate waste flow within watersheds. | 2012 |
-| USFS lands | [18] | Calculate population within watershed. | 2010 | 
-| National Atlas Wilderness Lands | [19] | Calculate waste flow within watersheds. | 2012 |
+| National Atlas NPS Lands | npsboundary.tif | [17] | Calculate waste flow within watersheds. | 2012 |
+| USFS lands | usfs_landunits.tif | [18] | Calculate population within watershed. | 2010 | 
+| National Atlas Wilderness Lands | wld_poly.tif | [19] | Calculate waste flow within watersheds. | 2012 |
 | Wetlands | [20] | Calculate population within watershed. | 2010 | 
-| NPS Administrative Boundaries | [21] | Calculate waste flow within watersheds. | 2012 |
-| NPS Class 1 airsheds | [22] | Calculate population within watershed. | 2010 |
-| Wild & Scenic Rivers | [23] | Calculate population within watershed. | 2010 |
-| Slope (12%) | [24] | Calculate population within watershed. | 2010 |
-| USFS Administrative Boundaries | [25] | Calculate population within watershed. | 2010 |
-| USFS Wilderness Areas | [26] | Calculate population within watershed. | 2010 |
-| USGS PADUS 1&2 | [27] | Calculate population within watershed. | 2010 |
-| State Protected Lands | [28] | Calculate population within watershed. | 2010 |
-| BLM NLCS National Conservation Areas | [29] | Calculate population within watershed. | 2010 |
-| USFS Wilderness Areas | [30] | Calculate population within watershed. | 2010 |
-| USFS Wilderness Areas | [31] | Calculate population within watershed. | 2010 |
-| USFS Wilderness Areas | [32] | Calculate population within watershed. | 2010 |
+| NPS Administrative Boundaries | npsboundary.tif | [21] | Calculate waste flow within watersheds. | 2012 |
+| NPS Class 1 airsheds | nps_airsheds.tif | [22] | Calculate population within watershed. | 2010 |
+| Wild & Scenic Rivers | wild_scenic_rivers.tif | [23] | Calculate population within watershed. | 2010 |
+| Slope (12%) | percent_slope.tif | [24] | Calculate population within watershed. | 2010 |
+| USFS Administrative Boundaries | usfs_admin.tif | [25] | Calculate population within watershed. | 2010 |
+| USFS Wilderness Areas | usfswilderness.tif | [26] | Calculate population within watershed. | 2010 |
+| USGS PADUS 1&2 | PADUS.tif | [27] | Calculate population within watershed. | 2010 |
+| State Protected Lands | protectedareas.tif | [28] | Calculate population within watershed. | 2010 |
+| BLM NLCS National Conservation Areas | nlcsconvservationareas.tif | [29] | Calculate population within watershed. | 2010 |
 
 ## References
 
@@ -58,12 +55,14 @@
 * [19] 
 * [20] 
 * [21]
-* [21] 
-* [21]
-* [21]
-* [21]
-* [21]
-* [21]
-* [21]
-* [21]
-* [21]
+* [22] 
+* [23]
+* [24]
+* [25]
+* [26]
+* [27]
+* [28]
+* [29]
+* [30]
+* [31]
+* [32]
