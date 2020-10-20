@@ -1,26 +1,48 @@
 ## The following are datasets that are supported by the `cerf` package:
 
-| Dataset | Reference | Usage | Year |
-| -- | -- | -- | -- |
-| HIFLD - Electric Retail Service Territories ArcGIS Open Data | [1] | Count the number of utilities that are served by power plants within the city's watershed | 2019 |
-| EIA Power Plant Data| [2] | Map plant ID to Utility IDs | 2010 and 2015 |
-| Nature Conservancy City Water Map | [3] | Count number of watersheds for each city and use the watersheds as spatial boundaries for city watershed teleconnections | 2016 |
-| UCS EW3 Energy-Water Database V1.3 | [4] | Count number of water dependent power plants within the watershed.  | 2008 |
-| National Anthropogenic Barrier Dataset (NABD) | [5] | Count number of flood control dams within the city’s watersheds | 2012 |
-| USDA Cropland Data Layer 2016 | [6] | Land classes per city zone | 2016 |
-| Development and Applications of a Comprehensive Land Use Classification and Map for the US | [7] | Count number of economic land use classes within the city’s watershed | 2013 |
-| FAO GCAM crop classes - GCAM data system v1.0 | [8] | Reclassify crop class raster to GCAM classes | 2018 |
-| GCAM v5.2 - Demeter | [9] | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
-| US Watershed Transfer Dataset | [10] | Count the number of transfers from one watershed to another. | 2020 |
-| USA Climate Regions | [11] | Count the number of climate regions that watershed reaches. | 2017 |
-| USA Census Population Data | [12] | Get population data for each city. | 2010 |
-| USGS HUC4 Dataset | [13] | Use HUC4 to connect to reach codes. | NA |
-| Urban Water Blueprint Dataset | [14] | Use watersheds, withdrawals, and city centroid shapefiles to conduct teleconnect analysis. | NA |
-| EPA Waste Flow Dataset | [15] | Calculate waste flow within watersheds. | 2012 |
-| US Population Raster | [16] | Calculate population within watershed. | 2010 |
- 
- 
+| Dataset | File Name | Reference | Usage | Year |
+| -- | -- | -- | -- | -- |
+| BLM NLCS Headwater Forest Reserve | [1] | C | 2019 |
+| Nature Conservancy lands | [2] | M | 2010 and 2015 |
+| BLM NLCS National Monuments | [3] | s | 2016 |
+| BLM NLCS Outstanding Natural Areas | [4] | Count number of water dependent power plants within the watershed.  | 2008 |
+| BLM NLCS Scenic Rivers | [5] | Count number of flood control dams within the city’s watersheds | 2012 |
+| BLM NLCS Steens Mountain CMPA | [6] | Land classes per city zone | 2016 |
+| BLM NLCS Trails Historic West | [7] | Count number of economic land use classes within the city’s watershed | 2013 |
+| BLM NLCS Trails Scenic East | [8] | Reclassify crop class raster to GCAM classes | 2018 |
+| BLM NLCS Wilderness | [9] | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
+| BLM NLCS Wilderness Study Areas | [10] | Count the number of transfers from one watershed to another. | 2020 |
+| FWS Critical Habitat | [11] | Count the number of climate regions that watershed reaches. | 2017 |
+| FWS Land Interests | [12] | Get population data for each city. | 2010 |
+| FWS National Wildlife Refuges | [13] | Use HUC4 to connect to reach codes. | NA |
+| FWS Special Designation | [14] | Use watersheds, withdrawals, and city centroid shapefiles to conduct teleconnect analysis. | NA |
+| ARS lands | [15] | Calculate waste flow within watersheds. | 2012 |
+| National Atlas FWS Lands | [16] | Calculate population within watershed. | 2010 |
+| National Atlas NPS Lands | [17] | Calculate waste flow within watersheds. | 2012 |
+| USFS lands | [18] | Calculate population within watershed. | 2010 | 
+| National Atlas Wilderness Lands | [19] | Calculate waste flow within watersheds. | 2012 |
+| Wetlands | [20] | Calculate population within watershed. | 2010 | 
+| NPS Administrative Boundaries | [21] | Calculate waste flow within watersheds. | 2012 |
+| NPS Class 1 airsheds | [22] | Calculate population within watershed. | 2010 |
+| Wild & Scenic Rivers | [23] | Calculate population within watershed. | 2010 |
+| Slope (12%) | [24] | Calculate population within watershed. | 2010 |
+| USFS Administrative Boundaries | [25] | Calculate population within watershed. | 2010 |
+| USFS Wilderness Areas | [26] | Calculate population within watershed. | 2010 |
+| USGS PADUS 1&2 | [27] | Calculate population within watershed. | 2010 |
+| State Protected Lands | [28] | Calculate population within watershed. | 2010 |
+| BLM NLCS National Conservation Areas | [29] | Calculate population within watershed. | 2010 |
+| USFS Wilderness Areas | [30] | Calculate population within watershed. | 2010 |
+| USFS Wilderness Areas | [31] | Calculate population within watershed. | 2010 |
+| USFS Wilderness Areas | [32] | Calculate population within watershed. | 2010 |
 
 ## References
 
+* [1] 
+* [1] 
+* [1] 
+* [1] 
+* [1] 
+* [1] 
+* [1] 
+* [1] 
 * [1] 
