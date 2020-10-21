@@ -1,4 +1,4 @@
-## The following are datasets that are supported by the `cerf` package:
+## The following are common suitability datasets that are supported by the `cerf` package:
 
 | Dataset | File Name | Reference | Usage | Year |
 | -- | -- | -- | -- | -- |
@@ -31,6 +31,18 @@
 | USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
 | State Protected Lands | protectedareas.tif | [28] |  | 2010 |
 | BLM NLCS National Conservation Areas | nlcsconvservationareas.tif | [29] |  | 2010 |
+
+## The following are specific suitability datasets that are supported by the `cerf` package:
+
+| Dataset | File Name | Reference | Usage | Year |
+| -- | -- | -- | -- | -- |
+| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
+| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
+| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
+| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
+| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
+| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
+| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
 
 ## References
 
