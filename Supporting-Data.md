@@ -36,13 +36,19 @@
 
 | Dataset | File Name | Reference | Usage | Year |
 | -- | -- | -- | -- | -- |
-| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
-| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
-| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
-| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
-| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
-| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
-| USGS PADUS 1&2 | PADUS.tif | [27] |  | 2010 |
+| Airports | PADUS.tif | [27] |  | 2010 |
+| Existing Wind Farms | windfarms.tif | [27] |  | 2010 |
+| Potential Wind Sites | PADUS.tif | [27] |  | 2010 |
+| Proximity to Railroad/Navigable Waterway | PADUS.tif | [27] |  | 2010 |
+| Coal Supply | PADUS.tif | [27] |  | 2010 |
+| NTAD CO nonattainment area | co_naa.tif | [27] |  | 2010 |
+| NTAD NOx nonattainment area | no2_naa.tif | [27] |  | 2010 |
+| NTAD ozone nonattainment area | ozonerestriction.tif | [27] |  | 2010 |
+| NTAD lead nonattainment area | leadrestrictions.tif | [27] |  | 2010 |
+| NTAD PM10 nonattainment area | pm10naa.tif | [27] |  | 2010 |
+| NTAD PM2.5 nonattainment area| pm25naa.tif | [27] |  | 2010 |
+| NTAD SOx nonattainment area | so2naa.tif | [27] |  | 2010 |
+| Earthquake Potential | PADUS.tif | [27] |  | 2010 |
 
 ## References
 
